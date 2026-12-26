@@ -12,8 +12,11 @@ I help teams reduce manual reporting work through BI automation, data pipelines 
 PORTFOLIO
 https://github.com/shark-2000/my_finance_hub
 
-CONTACT
-https://shark-2000.github.io/#enquiry
+CONSULTING
+https://katyayansharma.in/#consulting
+
+CONTACT DETAILS
+https://katyayansharma.in/Katyayan_Sharma_Resume_latest.pdf
 
 STARTER OFFERS
 1. Automate one recurring BI task: code, configuration, logs, runbook and walkthrough.
