@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <title>Aquavault | Secure File Exchange</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:#172333; background:#f4f6f8; line-height:1.55 }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; min-height:100dvh; display:grid; grid-template-rows:auto 1fr auto }
+    header { width:min(100%,1000px); margin:0 auto; padding:30px 32px; display:flex; align-items:center; justify-content:space-between; gap:16px }
+    .brand { font-size:18px; font-weight:730; letter-spacing:-.5px; display:flex; align-items:center; gap:10px }
+    .mark { width:24px;height:24px;border:2px solid #16675d;transform:rotate(45deg);border-radius:6px;display:grid;place-items:center }
+    .mark::after { content:""; width:10px;height:10px;border-radius:2px;background:#16675d }
+    .quiet { color:#627080; font-size:13px }
+    main { display:grid; place-items:center; padding:24px }
+    .panel { width:min(100%,470px); background:#fff; border:1px solid #dce3e8; border-radius:18px; padding:38px; box-shadow:0 14px 50px #263b4610 }
+    .lock { display:grid; place-items:center; width:62px;height:62px; background:#e9f3f1; border:1px solid #d5eae6; border-radius:15px; color:#146c62; margin-bottom:25px }
+    .lock-shape { width:24px;height:19px;border:2px solid currentColor;border-radius:4px;position:relative;margin-top:8px }
+    .lock-shape::before { content:"";position:absolute;width:13px;height:12px;left:50%;top:-13px;transform:translateX(-50%);border:2px solid currentColor;border-bottom:0;border-radius:9px 9px 0 0 }
+    .lock-shape::after {content:"";position:absolute;height:6px;width:2px;background:currentColor;left:9px;top:5px;border-radius:3px}
+    h1 { font-size:clamp(26px,5vw,33px); line-height:1.17; letter-spacing:-1.1px; margin:0 0 12px; font-weight:750 }
+    .lead { color:#52616f; margin:0 0 24px; font-size:15px }
+    .notice { border:1px solid #dce3e8;background:#f8fafb;border-radius:10px;padding:15px 16px;display:flex;gap:12px;align-items:flex-start }
+    .indicator { flex:none;width:9px;height:9px;background:#b57922;border-radius:50%;margin-top:7px }
+    .notice strong { display:block;font-size:14px;font-weight:650 }
+    .notice p { margin:4px 0 0;color:#5b6978;font-size:13px }
+    footer { text-align:center;padding:20px;color:#73808d;font-size:12px }
+    @media(max-width:540px) { header{padding:22px 20px} .panel{padding:27px} main{padding:16px} }
+  </style>
+</head>
+<body>
+  <header><div class="brand"><span class="mark" aria-hidden="true"></span>Aquavault</div><span class="quiet">File exchange</span></header>
+  <main>
+    <section class="panel" aria-labelledby="heading">
+      <div class="lock" aria-hidden="true"><div class="lock-shape"></div></div>
+      <h1 id="heading">Secure file exchange</h1>
+      <p class="lead">An invitation-only portal for sharing documents privately.</p>
+      <div class="notice" role="status"><span class="indicator" aria-hidden="true"></span><div><strong>Access not yet available</strong><p>Email verification has not been enabled. Please check back after the portal is activated.</p></div></div>
+    </section>
+  </main>
+  <footer>© Aquavault</footer>
+</body>
+</html>
